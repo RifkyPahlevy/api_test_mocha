@@ -1,0 +1,19 @@
+{
+  "name": "api_test_mocha",
+  "version": "1.0.0",
+  "description": "api_auto_with_mocha",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "^6.2.0",
+    "mocha": "^11.7.4",
+    "supertest": "^7.1.4"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10"
+  }
+}
